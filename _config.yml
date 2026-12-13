@@ -1,40 +1,72 @@
-# Configuración del sitio
-title: Jorge de la Flor — Software & Cyber-Physical Systems Developer
-description: Software architect and systems developer building software across cloud and embedded environments
+# ==========================================================
+# Configuración del sitio jafa.dev (Jekyll en GitHub Pages)
+# ==========================================================
+title: Jorge de la Flor
+# Rol que se muestra en el inicio, en <title> y en las tarjetas de ponente.
+# Si cambias tu posicionamiento, cámbialo solo aquí.
+tagline: Embedded Rust & Firmware Engineer
+description: >-
+  Firmware y software embebido en Rust y C para ESP32, STM32, Nordic nRF y RP2040.
+  También llevo sistemas Python y Rust a producción en la nube.
 url: "https://jafa.dev"
 baseurl: ""
+locale: es_PE
+logo: /assets/images/avatar.jpg
 
-# Autor
+# Autor (lo usan jekyll-seo-tag y el feed)
 author:
-  name: Jorge Aurelio de la Flor Argandona
+  name: Jorge de la Flor
   email: frostcore@jafa.dev
-  github: Jorge-de-la-Flor
-  linkedin: jorge-de-la-flor
+  url: https://jafa.dev
 
-# Redes sociales
+# Perfiles para datos estructurados (jekyll-seo-tag)
 social:
+  name: Jorge de la Flor
+  links:
+    - https://github.com/Jorge-de-la-Flor
+    - https://www.linkedin.com/in/jorge-de-la-flor
+    - https://sessionize.com/jorge-de-la-flor
+
+# Datos de contacto que usan header, footer e inicio
+contacto:
+  email: frostcore@jafa.dev
   github: Jorge-de-la-Flor
   linkedin: jorge-de-la-flor
   linktree: https://linktr.ee/frost_core
   sessionize: https://sessionize.com/jorge-de-la-flor
 
 # Configuración de Jekyll
+# Sin tema: el sitio usa sus propios layouts y estilos
+theme: null
 permalink: pretty
 markdown: kramdown
 highlighter: rouge
+kramdown:
+  input: GFM
+  hard_wrap: false
+sass:
+  style: compressed
 
-# Plugins
+# Feed RSS del blog en /feed.xml
+feed:
+  path: feed.xml
+
+# Plugins (todos están soportados por GitHub Pages)
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
 
 exclude:
   - Gemfile
   - Gemfile.lock
+  - README.md
   - node_modules
   - vendor
-  - .gitignore
-  - README.md
+  - .bundle
+  - .jekyll-cache
+  - .sass-cache
 
 defaults:
   - scope:
@@ -42,3 +74,17 @@ defaults:
       type: "pages"
     values:
       layout: "default"
+      image: /assets/images/avatar.jpg
+  # Páginas de texto (Sobre mí, Proyectos, CV, Blog...): columna de lectura
+  - scope:
+      path: "pages"
+      type: "pages"
+    values:
+      layout: "page"
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      permalink: /blog/:title/
+      image: /assets/images/avatar.jpg

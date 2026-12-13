@@ -1,0 +1,156 @@
+---
+layout: default
+---
+{%- comment -%} Página de inicio {%- endcomment -%}
+<section class="profile-hero" aria-labelledby="nombre">
+  <div class="hero-text">
+    <p class="hero-eyebrow">Hola, soy</p>
+    <h1 id="nombre" class="profile-name">Jorge de la Flor</h1>
+    <p class="profile-role">{{ site.tagline }}</p>
+    <p class="profile-focus">Rust · C · Python — firmware, sistemas embebidos y servicios en producción</p>
+    <p class="profile-pitch">
+      Escribo firmware en Rust y C para ESP32, STM32, Nordic nRF y RP2040, y llevo a producción
+      sistemas Python y Rust en la nube desde 2023.
+    </p>
+
+    <div class="hero-actions">
+      <a href="{{ '/projects/' | relative_url }}" class="cta-button">Ver proyectos</a>
+      <a href="{{ '/cv/' | relative_url }}" class="cta-button secondary">Ver CV</a>
+    </div>
+
+    {% include social-links.html %}
+  </div>
+
+  <div class="hero-photo">
+    <img src="{{ '/assets/images/avatar.jpg' | relative_url }}" alt="Foto de Jorge de la Flor"
+         class="profile-avatar" width="240" height="288">
+  </div>
+
+  <ul class="tech-badges" aria-label="Tecnologías principales">
+    <li class="tech-badge rust"><i class="fab fa-rust" aria-hidden="true"></i> Embedded Rust</li>
+    <li class="tech-badge cpp"><i class="fas fa-microchip" aria-hidden="true"></i> C embebido</li>
+    <li class="tech-badge embedded"><i class="fas fa-memory" aria-hidden="true"></i> ESP32 · STM32 · nRF · RP2040</li>
+    <li class="tech-badge python"><i class="fab fa-python" aria-hidden="true"></i> Python</li>
+    <li class="tech-badge cloud"><i class="fas fa-cloud" aria-hidden="true"></i> Azure · AWS</li>
+  </ul>
+</section>
+
+<section aria-labelledby="sobre-mi">
+  <h2 id="sobre-mi">Sobre mí</h2>
+  <div class="lead">
+    <p>
+      Soy ingeniero de software y sistemas ciberfísicos. Trabajo con <strong>Rust, C y Python</strong>
+      en firmware embebido, servicios cloud y herramientas de lenguajes.
+    </p>
+    <p>
+      Desde 2023 soy <strong>Ingeniero de Software Líder en CR Solutions</strong>, donde creé desde cero
+      la plataforma con la que opera la empresa. En paralelo trabajo de forma independiente en servicios
+      embebidos y en productos propios como <strong>Pyperantio</strong>, <strong>Apider</strong>,
+      <strong>Refrendo</strong> y <strong>OMNI-PY</strong>. También soy instructor técnico, mentor
+      open-source y ponente.
+    </p>
+  </div>
+  <p class="section-more"><a href="{{ '/about/' | relative_url }}" class="cta-link">Conoce más sobre mí →</a></p>
+</section>
+
+<section aria-labelledby="proyectos">
+  <h2 id="proyectos">Proyectos destacados</h2>
+  <div class="card-grid">
+    <article class="card">
+      <h3 class="card-title"><i class="fas fa-microchip accent-rust" aria-hidden="true"></i> Pyperantio</h3>
+      <p class="card-tags">Python · Rust · C · embassy · esp-hal · rp2040-hal</p>
+      <p class="card-desc">
+        Una sola API tipada en Python describe un programa embebido y genera un proyecto de firmware
+        nativo por target, en Rust o en C.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3 class="card-title"><i class="fas fa-satellite-dish accent-embedded" aria-hidden="true"></i> Plataforma de Sensado Distribuido</h3>
+      <p class="card-tags">ESP32 · Raspberry Pi · Kalman · MQTT</p>
+      <p class="card-desc">
+        Sistema ciberfísico de tres nodos: filtro de Kalman en el MCU, pipeline multi-sensor con FSM
+        y distribución UART → MQTT → edge con dashboard en vivo.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3 class="card-title"><i class="fas fa-industry accent-cpp" aria-hidden="true"></i> Refrendo</h3>
+      <p class="card-tags">Rust · TLS 1.3 · IEC 62443-4-2</p>
+      <p class="card-desc">
+        Remediación gobernada para servidores de planta en entornos OT: cada corrección es un permiso
+        firmado de un catálogo cerrado, con auditoría a prueba de manipulación.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3 class="card-title"><i class="fas fa-cloud accent-python" aria-hidden="true"></i> Apider SDK</h3>
+      <p class="card-tags">Python · Azure Functions · PyPI · MCP</p>
+      <p class="card-desc">
+        Runtime serverless multi-tenant en producción sobre Azure y publicado en PyPI, validado por
+        una suite end-to-end de 61 checks contra producción.
+      </p>
+    </article>
+  </div>
+  <p class="section-more"><a href="{{ '/projects/' | relative_url }}" class="cta-link">Ver todos los proyectos →</a></p>
+</section>
+
+<section aria-labelledby="experiencia">
+  <h2 id="experiencia">Experiencia</h2>
+  <div class="card-grid">
+    <article class="card">
+      <h3 class="card-title"><i class="fas fa-building accent-python" aria-hidden="true"></i> CR Solutions</h3>
+      <p class="card-tags">Ingeniero de Software Líder · sep 2023 – presente</p>
+      <p class="card-desc">Creé y mantengo la plataforma con la que opera la empresa: backend Python, base de datos y web.</p>
+    </article>
+    <article class="card">
+      <h3 class="card-title"><i class="fas fa-microchip accent-rust" aria-hidden="true"></i> Independiente</h3>
+      <p class="card-tags">Ingeniero de Software de Sistemas y Cloud · ago 2024 – presente</p>
+      <p class="card-desc">Servicios embebidos para laboratorios automotrices y productos propios en Rust, C y Python.</p>
+    </article>
+    <article class="card">
+      <h3 class="card-title"><i class="fas fa-graduation-cap accent-ml" aria-hidden="true"></i> Instructor y mentor</h3>
+      <p class="card-tags">Latinoamérica · ene 2024 – presente</p>
+      <p class="card-desc">Python, Rust y sistemas de bajo nivel para desarrolladores y estudiantes de cinco países.</p>
+    </article>
+  </div>
+  <p class="section-more"><a href="{{ '/cv/' | relative_url }}" class="cta-link">Ver CV completo →</a></p>
+</section>
+
+<section aria-labelledby="charlas">
+  <h2 id="charlas">Charlas recientes</h2>
+  <ul class="talks-list compact">
+    {%- for charla in site.data.charlas limit: 3 %}
+    <li class="talk-item">
+      <p class="talk-date">{{ charla.fecha }} · {{ charla.lugar }}</p>
+      <h3>
+        {%- if charla.url %}<a href="{{ charla.url | relative_url }}">{{ charla.titulo }}</a>{% else %}{{ charla.titulo }}{% endif -%}
+      </h3>
+      <p class="talk-event">{{ charla.evento }}</p>
+    </li>
+    {%- endfor %}
+  </ul>
+  <p class="section-more"><a href="{{ '/talks/' | relative_url }}" class="cta-link">Ver todas las charlas →</a></p>
+</section>
+
+{%- assign ultimo = site.posts | first %}
+{%- if ultimo %}
+<section aria-labelledby="blog">
+  <h2 id="blog">Último artículo</h2>
+  <article class="post-card">
+    <p class="post-meta">{{ ultimo.date | date: "%d/%m/%Y" }}</p>
+    <h3><a href="{{ ultimo.url | relative_url }}">{{ ultimo.title }}</a></h3>
+    <p>{{ ultimo.description | default: ultimo.excerpt | strip_html | truncatewords: 30 }}</p>
+  </article>
+  <p class="section-more"><a href="{{ '/blog/' | relative_url }}" class="cta-link">Ver el blog →</a></p>
+</section>
+{%- endif %}
+
+<section aria-labelledby="contacto" class="contact-cta panel">
+  <h2 id="contacto">Contacto</h2>
+  <p>¿Tienes un puesto de firmware o sistemas embebidos, un proyecto o una charla en mente? Escríbeme.</p>
+  <div class="hero-actions">
+    <a href="mailto:{{ site.contacto.email }}" class="cta-button"><i class="fas fa-paper-plane" aria-hidden="true"></i> Escribirme</a>
+    <a href="{{ '/contact/' | relative_url }}" class="cta-link">Más formas de contacto →</a>
+  </div>
+</section>

@@ -1,36 +1,35 @@
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>
-    {% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}
-  </title>
-  <meta name="description" content="{{ site.description }}" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Font Awesome 6 -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
-
-  <!-- Estilos principales -->
-  <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}" />
-
-  <!-- Toggle modo oscuro/claro -->
+  <!-- Aplica el tema guardado antes de pintar la página (evita el parpadeo) -->
   <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      const toggle = document.getElementById('theme-toggle');
-      if (!toggle) return;
-
-      const currentTheme = localStorage.getItem('theme') || 'dark';
-      document.documentElement.setAttribute('data-theme', currentTheme);
-
-      toggle.addEventListener('click', function() {
-        const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        document.documentElement.setAttribute('data-theme', theme);
-        localStorage.setItem('theme', theme);
-      });
-    });
+    (function () {
+      var raiz = document.documentElement;
+      var tema = 'dark';
+      try { tema = localStorage.getItem('theme') || 'dark'; } catch (e) { /* sin almacenamiento */ }
+      raiz.setAttribute('data-theme', tema);
+      // Marca que hay JavaScript: solo entonces el menú móvil se pliega tras el botón
+      raiz.classList.add('js');
+    })();
   </script>
 
-  {% feed_meta %} {% seo %}
+  <!-- Título, descripción, Open Graph y datos estructurados -->
+  {% seo %}
+  {% feed_meta %}
+
+  <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{ '/assets/images/avatar.jpg' | relative_url }}">
+  <meta name="theme-color" content="#0a0e17">
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=JetBrains+Mono:wght@400;600&display=swap">
+
+  <!-- Íconos (Font Awesome 6) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Estilos del sitio -->
+  <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}">
 </head>

@@ -1,0 +1,31 @@
+# Lista de charlas (de la más reciente a la más antigua).
+# La usan el inicio, la página /talks/ y la página /cv/.
+# "url" es opcional: solo pon una si la charla tiene su propia página.
+
+- titulo: "De Python a Bare-Metal: Repensando la Abstracción en Sistemas Embebidos"
+  evento: "BoyaConf 2026"
+  lugar: "Tunja, Colombia"
+  fecha: "Noviembre 2026"
+  fecha_corta: "nov 2026"
+
+- titulo: "Rust en AWS Lambda: tu primera función serverless con Cargo Lambda"
+  evento: "Road to AWS Community Day Perú 2026 (AWS User Group Perú)"
+  lugar: "Perú"
+  fecha: "Septiembre 2026"
+  fecha_corta: "sep 2026"
+
+- titulo: "Aislamiento y Límites de Confianza en Producción: Construyendo Sistemas a Prueba de Fallos"
+  evento: "CSWeek Perú 2026"
+  lugar: "Lima, Perú"
+  fecha: "Agosto 2026"
+  fecha_corta: "ago 2026"
+  url: /talks/csweek-2026/
+  resumen: "Cómo diseñar sistemas con límites de confianza claros, que preserven sus invariantes y fallen de forma contenida en producción."
+
+- titulo: "Building a Multi-Tenant Python Runtime on Azure Functions"
+  evento: "Microsoft Build 2026 Community Event (Azure User Group Latam)"
+  lugar: "IDAT, Lima, Perú"
+  fecha: "Junio 2026"
+  fecha_corta: "jun 2026"
+  url: /talks/microsoft-build-2026/
+  resumen: "Arquitectura y lecciones de construir un runtime Python serverless multi-tenant sobre Azure Functions."

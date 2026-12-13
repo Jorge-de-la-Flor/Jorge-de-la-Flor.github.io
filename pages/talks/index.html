@@ -1,0 +1,42 @@
+---
+title: Charlas
+description: Charlas de Jorge de la Flor sobre firmware, Rust, sistemas distribuidos y confiabilidad.
+permalink: /talks/
+redirect_from:
+  - /md_pages/talks/
+  - /md_pages/posts/
+---
+<h1>Charlas</h1>
+
+<p class="lead">
+  Charlas y sesiones técnicas en comunidades y conferencias de Latinoamérica, entre la
+  <strong>abstracción de alto nivel y el hardware</strong>: firmware, Rust, sistemas distribuidos,
+  aislamiento y confiabilidad.
+</p>
+
+<ul class="talks-list">
+  {%- for charla in site.data.charlas %}
+  <li class="talk-item">
+    <p class="talk-date"><i class="far fa-calendar-alt" aria-hidden="true"></i> {{ charla.fecha }} · {{ charla.lugar }}</p>
+    <h2>
+      {%- if charla.url %}<a href="{{ charla.url | relative_url }}">{{ charla.titulo }}</a>{% else %}{{ charla.titulo }}{% endif -%}
+    </h2>
+    <p class="talk-event">{{ charla.evento }}</p>
+    {%- if charla.resumen %}<p>{{ charla.resumen }}</p>{% endif %}
+    {%- if charla.url %}<p><a href="{{ charla.url | relative_url }}" class="cta-link">Ver charla →</a></p>{% endif %}
+  </li>
+  {%- endfor %}
+</ul>
+
+<h2>¿Quieres que hable en tu evento?</h2>
+<p>
+  Si organizas un meetup, una conferencia o una actividad académica, escríbeme a
+  <a href="mailto:{{ site.contacto.email }}">{{ site.contacto.email }}</a>.
+  Mi perfil de ponente está en <a href="{{ site.contacto.sessionize }}" target="_blank" rel="noopener">Sessionize</a>.
+</p>
+<p>
+  Cuando una charla se basa en un proyecto propio, muestro las ideas, decisiones y resultados,
+  sin exponer detalles internos que son propiedad intelectual o están en desarrollo.
+</p>
+
+<p class="back-link"><a href="{{ '/' | relative_url }}" class="cta-link">← Volver al inicio</a></p>

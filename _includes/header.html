@@ -1,22 +1,42 @@
+{%- comment -%} Menú principal. Para agregar una página, añade una línea a "menu". {%- endcomment -%}
+{%- capture menu -%}
+/about/|Sobre mí
+/projects/|Proyectos
+/stack/|Stack
+/talks/|Charlas
+/blog/|Blog
+/services/|Servicios
+/cv/|CV
+/contact/|Contacto
+{%- endcapture -%}
 <header class="site-header">
-  <nav class="nav">
+  <nav class="container nav" aria-label="Navegación principal">
     <a href="{{ '/' | relative_url }}" class="nav-brand">
-      <span class="brand-icon">&lt;/&gt;</span>
-      Jorge de la Flor
+      <span class="brand-icon" aria-hidden="true">&lt;/&gt;</span>
+      <span>Jorge de la Flor</span>
     </a>
-    <ul class="nav-links">
-      <li><a href="{{ '/' | relative_url }}">Inicio</a></li>
-      <li><a href="{{ '/md_pages/about/' | relative_url }}">Sobre mí</a></li>
-      <li><a href="{{ '/md_pages/services/' | relative_url }}">Servicios</a></li>
-      <li><a href="{{ '/md_pages/projects/' | relative_url }}">Proyectos</a></li>
-      <li><a href="{{ '/md_pages/stack/' | relative_url }}">Tech Stack</a></li>
-      <li><a href="{{ '/md_pages/posts/' | relative_url }}">Blog & Charlas</a></li>
-      <li><a href="{{ '/md_pages/contact/' | relative_url }}">Contacto</a></li>
-      <li>
-        <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
-          <i class="fas fa-moon"></i>
-        </button>
-      </li>
+
+    <ul id="menu" class="nav-links">
+      {%- assign items = menu | strip | newline_to_br | split: '<br />' %}
+      {%- for item in items %}
+        {%- assign partes = item | strip | split: '|' %}
+        {%- assign ruta = partes[0] %}
+        <li>
+          {%- comment -%} aria-current solo en la página exacta; la sección (p. ej. una charla) se marca con "activo" {%- endcomment %}
+          <a href="{{ ruta | relative_url }}"
+             {% if page.url == ruta %}aria-current="page"{% elsif page.url contains ruta %}class="activo"{% endif %}>{{ partes[1] }}</a>
+        </li>
+      {%- endfor %}
     </ul>
+
+    <div class="nav-actions">
+      <button id="theme-toggle" class="icon-button" type="button" aria-label="Cambiar entre tema claro y oscuro">
+        <i class="fas fa-moon" aria-hidden="true"></i>
+      </button>
+      <button id="menu-toggle" class="icon-button menu-toggle" type="button"
+              aria-label="Abrir menú" aria-controls="menu" aria-expanded="false">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
   </nav>
 </header>

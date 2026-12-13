@@ -1,15 +1,16 @@
-# v0 sandbox internal files
-__v0_runtime_loader.js
-__v0_devtools.tsx
-__v0_jsx-dev-runtime.ts
-.snowflake/
-.v0-trash/
-.vercel/
+# Salida y caché de Jekyll (GitHub Pages construye el sitio solo)
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
 
-# Environment variables
-.env*.local
+# Dependencias locales de Ruby
+.bundle/
+vendor/
+Gemfile.lock
 
-# Common ignores
-node_modules
-.next/
+# Sistema operativo y editores
 .DS_Store
+Thumbs.db
+.vscode/
+.idea/

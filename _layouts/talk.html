@@ -1,0 +1,66 @@
+---
+layout: default
+---
+{%- comment -%}
+  Layout de una charla. Los datos salen del front matter de cada página:
+  evento, fecha, lugar, video ({src, ancho, alto, descripcion}),
+  materiales (lista de {titulo, url, icono}) y galeria (lista de {src, alt, ancho, alto}).
+  Solo se muestran las secciones que tienen datos: así no quedan enlaces vacíos.
+{%- endcomment -%}
+<article class="talk-page">
+  <header class="talk-header">
+    <h1>{{ page.titulo | default: page.title }}</h1>
+    {%- if page.subtitulo %}<p class="talk-subtitle">{{ page.subtitulo }}</p>{% endif %}
+    <p class="talk-meta">
+      <i class="far fa-calendar-alt" aria-hidden="true"></i> {{ page.fecha }}
+      · <i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ page.lugar }}
+    </p>
+    <p class="talk-event">{{ page.evento }}</p>
+  </header>
+
+  <div class="talk-content">
+    {{ content }}
+  </div>
+
+  {%- if page.video %}
+  <section aria-labelledby="video">
+    <h2 id="video">Video</h2>
+    <video class="talk-video" controls preload="metadata" playsinline
+           width="{{ page.video.ancho }}" height="{{ page.video.alto }}"
+           aria-label="{{ page.video.descripcion }}">
+      <source src="{{ page.video.src | relative_url }}" type="video/mp4">
+      Tu navegador no reproduce video. <a href="{{ page.video.src | relative_url }}">Descárgalo aquí</a>.
+    </video>
+  </section>
+  {%- endif %}
+
+  {%- if page.materiales and page.materiales.size > 0 %}
+  <section aria-labelledby="materiales">
+    <h2 id="materiales">Materiales</h2>
+    <ul class="materials-list">
+      {%- for m in page.materiales %}
+      {%- if m.url contains '://' %}{% assign enlace = m.url %}{% else %}{% assign enlace = m.url | relative_url %}{% endif %}
+      <li><a href="{{ enlace }}" {% if m.url contains '://' %}target="_blank" rel="noopener"{% endif %}><i class="fas fa-{{ m.icono | default: 'file' }}" aria-hidden="true"></i> {{ m.titulo }}</a></li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+
+  {%- if page.galeria and page.galeria.size > 0 %}
+  <section aria-labelledby="galeria">
+    <h2 id="galeria">Galería</h2>
+    <div class="gallery">
+      {%- for foto in page.galeria %}
+      <a href="{{ foto.src | relative_url }}" target="_blank" rel="noopener">
+        <img src="{{ foto.src | relative_url }}" alt="{{ foto.alt }}" loading="lazy"
+             {% if foto.ancho %}width="{{ foto.ancho }}" height="{{ foto.alto }}"{% endif %}>
+      </a>
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endif %}
+
+  {% include ponente.html %}
+
+  <p class="back-link"><a href="{{ '/talks/' | relative_url }}" class="cta-link">← Volver a Charlas</a></p>
+</article>

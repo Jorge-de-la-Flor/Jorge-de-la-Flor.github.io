@@ -1,0 +1,16 @@
+{%- comment -%}
+  Íconos de contacto. Uso: {% include social-links.html clase="social-links" %}
+  (el footer usa clase="footer-links").
+{%- endcomment -%}
+{%- assign c = site.contacto -%}
+<div class="{{ include.clase | default: 'social-links' }}">
+  <a href="mailto:{{ c.email }}" class="social-link" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+  <a href="https://www.linkedin.com/in/{{ c.linkedin }}" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+  <a href="https://github.com/{{ c.github }}" class="social-link" aria-label="GitHub" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i></a>
+  {%- if c.sessionize %}
+  <a href="{{ c.sessionize }}" class="social-link" aria-label="Sessionize" target="_blank" rel="noopener"><i class="fas fa-microphone-alt" aria-hidden="true"></i></a>
+  {%- endif %}
+  {%- if c.linktree %}
+  <a href="{{ c.linktree }}" class="social-link" aria-label="Linktree" target="_blank" rel="noopener"><i class="fas fa-link" aria-hidden="true"></i></a>
+  {%- endif %}
+</div>

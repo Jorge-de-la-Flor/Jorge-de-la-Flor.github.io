@@ -1,23 +1,37 @@
 ---
 layout: default
 ---
-
+{%- comment -%}
+  Layout de un artículo del blog. Front matter que usa:
+  title, date, description, tags (lista) y, opcional, updated (fecha de actualización).
+  El tiempo de lectura se calcula solo (unas 200 palabras por minuto).
+{%- endcomment -%}
+{%- assign palabras = content | strip_html | number_of_words -%}
+{%- assign minutos = palabras | divided_by: 200 | at_least: 1 -%}
 <article class="blog-post">
-  <h1>{{ page.title }}</h1>
-  <div class="post-meta">
-    <span class="post-date"><i class="far fa-calendar-alt"></i> {{ page.date | date: "%d/%m/%Y" }}</span>
-    <span class="post-categories">
-      {% for category in page.categories %}
-        <span class="post-category">{{ category }}</span>
-      {% endfor %}
-    </span>
-  </div>
-  
+  <header class="post-header">
+    <h1>{{ page.title }}</h1>
+    <p class="post-meta">
+      <span><i class="far fa-calendar-alt" aria-hidden="true"></i>
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d/%m/%Y" }}</time></span>
+      {%- if page.updated %}
+      <span>Actualizado: <time datetime="{{ page.updated | date_to_xmlschema }}">{{ page.updated | date: "%d/%m/%Y" }}</time></span>
+      {%- endif %}
+      <span><i class="far fa-clock" aria-hidden="true"></i> {{ minutos }} min de lectura</span>
+    </p>
+    {%- if page.tags.size > 0 %}
+    <ul class="post-tags" aria-label="Etiquetas">
+      {%- for tag in page.tags %}<li class="post-category">{{ tag }}</li>{% endfor %}
+    </ul>
+    {%- endif %}
+  </header>
+
   <div class="post-content">
     {{ content }}
   </div>
-  
-  <div class="post-footer">
-    <a href="{{ '/md_pages/posts/' | relative_url }}#blog" class="cta-link">← Volver al blog</a>
-  </div>
+
+  <footer class="post-footer">
+    <a href="{{ '/blog/' | relative_url }}" class="cta-link">← Volver al blog</a>
+    <a href="{{ '/feed.xml' | relative_url }}" class="cta-link"><i class="fas fa-rss" aria-hidden="true"></i> RSS</a>
+  </footer>
 </article>

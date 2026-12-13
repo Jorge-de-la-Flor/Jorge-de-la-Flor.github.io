@@ -2,12 +2,55 @@
 <html lang="es">
   {% include head.html %}
   <body>
-    <div class="container">
-      {% include header.html %}
-      <main class="content">
-        {{ content }}
-      </main>
-      {% include footer.html %}
-    </div>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    {% include header.html %}
+    <main id="contenido" class="container content">
+      {{ content }}
+    </main>
+    {% include footer.html %}
+
+    <script>
+      (function () {
+        // ---------- Botón de tema claro/oscuro ----------
+        var boton = document.getElementById('theme-toggle');
+        if (boton) {
+          var icono = boton.querySelector('i');
+          // Muestra el sol en modo oscuro (para pasar a claro) y la luna en modo claro
+          function pintarIcono(tema) {
+            icono.className = tema === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+          }
+          pintarIcono(document.documentElement.getAttribute('data-theme'));
+
+          boton.addEventListener('click', function () {
+            var actual = document.documentElement.getAttribute('data-theme');
+            var nuevo = actual === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', nuevo);
+            try { localStorage.setItem('theme', nuevo); } catch (e) { /* modo privado: no se guarda */ }
+            pintarIcono(nuevo);
+          });
+        }
+
+        // ---------- Menú en móvil ----------
+        var menuBoton = document.getElementById('menu-toggle');
+        var menu = document.getElementById('menu');
+        if (menuBoton && menu) {
+          function cerrarMenu() {
+            menu.classList.remove('abierto');
+            menuBoton.setAttribute('aria-expanded', 'false');
+          }
+          menuBoton.addEventListener('click', function () {
+            var abierto = menu.classList.toggle('abierto');
+            menuBoton.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+          });
+          // Escape cierra el menú y devuelve el foco al botón
+          document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && menu.classList.contains('abierto')) {
+              cerrarMenu();
+              menuBoton.focus();
+            }
+          });
+        }
+      })();
+    </script>
   </body>
 </html>
