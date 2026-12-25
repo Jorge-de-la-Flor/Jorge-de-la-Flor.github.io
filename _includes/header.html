@@ -1,5 +1,6 @@
 {%- comment -%} Menú principal. Para agregar una página, añade una línea a "menu". {%- endcomment -%}
 {%- capture menu -%}
+/|Inicio
 /about/|Sobre mí
 /projects/|Proyectos
 /stack/|Stack
@@ -22,9 +23,9 @@
         {%- assign partes = item | strip | split: '|' %}
         {%- assign ruta = partes[0] %}
         <li>
-          {%- comment -%} aria-current solo en la página exacta; la sección (p. ej. una charla) se marca con "activo" {%- endcomment %}
+          {%- comment -%} aria-current solo en la página exacta; la sección (p. ej. una charla) se marca con "activo". "Inicio" solo se marca en la portada. {%- endcomment %}
           <a href="{{ ruta | relative_url }}"
-             {% if page.url == ruta %}aria-current="page"{% elsif page.url contains ruta %}class="activo"{% endif %}>{{ partes[1] }}</a>
+             {% if page.url == ruta %}aria-current="page"{% elsif ruta != '/' and page.url contains ruta %}class="activo"{% endif %}>{{ partes[1] }}</a>
         </li>
       {%- endfor %}
     </ul>

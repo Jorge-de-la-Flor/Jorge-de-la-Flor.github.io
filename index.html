@@ -9,9 +9,12 @@ layout: default
     <p class="profile-role">{{ site.tagline }}</p>
     <p class="profile-focus">Rust · C · Python — firmware, sistemas embebidos y servicios en producción</p>
     <p class="profile-pitch">
-      Escribo firmware en Rust y C para ESP32, STM32, Nordic nRF y RP2040, y llevo a producción
-      sistemas Python y Rust en la nube desde 2023.
+      Escribo firmware en Rust y C para ESP32, STM32, Nordic nRF y RP2040. Tengo sistemas Python
+      en producción desde 2023, sobre Azure, y despliego Rust en AWS Lambda.
     </p>
+    {%- if site.busco and site.busco != "" %}
+    <p class="hero-status"><span class="status-dot" aria-hidden="true"></span><span>Abierto a roles de <strong>{{ site.busco }}</strong>{%- if site.modalidad and site.modalidad != "" %}<span class="hero-modalidad">{{ site.modalidad }}</span>{%- endif %}</span></p>
+    {%- endif %}
 
     <div class="hero-actions">
       <a href="{{ '/projects/' | relative_url }}" class="cta-button">Ver proyectos</a>
@@ -39,11 +42,11 @@ layout: default
   <h2 id="sobre-mi">Sobre mí</h2>
   <div class="lead">
     <p>
-      Soy ingeniero de software y sistemas ciberfísicos. Trabajo con <strong>Rust, C y Python</strong>
+      Soy <strong>Software &amp; Cyber-Physical Systems Engineer</strong>. Trabajo con <strong>Rust, C y Python</strong>
       en firmware embebido, servicios cloud y herramientas de lenguajes.
     </p>
     <p>
-      Desde 2023 soy <strong>Ingeniero de Software Líder en CR Solutions</strong>, donde creé desde cero
+      Desde 2023 soy <strong>Lead Software Engineer en CR Solutions</strong>, donde creé desde cero
       la plataforma con la que opera la empresa. En paralelo trabajo de forma independiente en servicios
       embebidos y en productos propios como <strong>Pyperantio</strong>, <strong>Apider</strong>,
       <strong>Refrendo</strong> y <strong>OMNI-PY</strong>. También soy instructor técnico, mentor
@@ -100,12 +103,12 @@ layout: default
   <div class="card-grid">
     <article class="card">
       <h3 class="card-title"><i class="fas fa-building accent-python" aria-hidden="true"></i> CR Solutions</h3>
-      <p class="card-tags">Ingeniero de Software Líder · sep 2023 – presente</p>
+      <p class="card-tags">Lead Software Engineer · sep 2023 – presente</p>
       <p class="card-desc">Creé y mantengo la plataforma con la que opera la empresa: backend Python, base de datos y web.</p>
     </article>
     <article class="card">
       <h3 class="card-title"><i class="fas fa-microchip accent-rust" aria-hidden="true"></i> Independiente</h3>
-      <p class="card-tags">Ingeniero de Software de Sistemas y Cloud · ago 2024 – presente</p>
+      <p class="card-tags">Systems &amp; Cloud Software Engineer · ago 2024 – presente</p>
       <p class="card-desc">Servicios embebidos para laboratorios automotrices y productos propios en Rust, C y Python.</p>
     </article>
     <article class="card">

@@ -1,6 +1,6 @@
 ---
 title: Sobre mí
-description: Experiencia, formación y forma de trabajar de Jorge de la Flor, ingeniero de firmware y software embebido en Rust, C y Python.
+description: "Experiencia, formación y forma de trabajar de Jorge de la Flor, Software & Cyber-Physical Systems Engineer: firmware y software embebido en Rust, C y Python."
 permalink: /about/
 redirect_from:
   - /md_pages/about/
@@ -10,7 +10,7 @@ redirect_from:
 
 ## Perfil
 
-Soy **Jorge de la Flor**, ingeniero de software y sistemas ciberfísicos. Trabajo con **Rust, C y Python** en firmware embebido, servicios cloud y herramientas de lenguajes.
+Soy **Jorge de la Flor**, Software & Cyber-Physical Systems Engineer. Trabajo con **Rust, C y Python** en firmware embebido, servicios cloud y herramientas de lenguajes.
 
 Construí y mantengo la plataforma con la que opera una empresa de administración de propiedades, en producción desde 2023. En paralelo desarrollo productos propios: un motor que genera firmware nativo en Rust y C para microcontroladores, un runtime de automatización multi-tenant publicado en PyPI sobre Azure y un transpilador bidireccional entre cuatro lenguajes. Cada uno se verifica compilando y ejecutando su salida con toolchains reales.
 
@@ -22,7 +22,7 @@ También soy instructor técnico, mentor open-source y ponente invitado.
 
 ## Experiencia
 
-### Ingeniero de Software Líder — CR Solutions
+### Lead Software Engineer — CR Solutions
 
 *sep 2023 – presente*
 
@@ -31,12 +31,12 @@ También soy instructor técnico, mentor open-source y ponente invitado.
 - Elegí stack y proveedores al menor costo operativo viable (por ejemplo, la web pasó de hosting pago a GitHub Pages + Cloudflare), llevé los sistemas a producción estable y capacité al personal con documentación.
 - Asumí toda la tecnología de la empresa, del software al soporte diario, con mínimo privilegio: cuentas individuales, sin contraseñas compartidas y accesos revocados al salir o cambiar de rol.
 
-### Ingeniero de Software de Sistemas y Cloud — Independiente
+### Systems & Cloud Software Engineer — Independiente
 
 *ago 2024 – presente*
 
 - Servicios embebidos a pedido para laboratorios automotrices; por ejemplo, hice que una ECU de Hyundai se comunicara con un módulo Mitsubishi.
-- Productos propios: **Pyperantio** (firmware en Rust y C para 33 targets de MCU), **Apider** (en producción sobre Azure y publicado en PyPI), **OMNI-PY** (transpilador 16/16 entre Java, Go, JavaScript y Rust) y **Refrendo** (remediación gobernada para entornos OT). Los detalles están en [Proyectos]({{ '/projects/' | relative_url }}).
+- Productos propios: **Apider** (en producción sobre Azure y publicado en PyPI, validado por una suite end-to-end de 61 checks contra producción), **Pyperantio** (firmware para 33 targets de MCU en Rust y C, compilado en cada cambio con cada toolchain real) y **OMNI-PY** (transpilador 16/16 entre Java, Go, JavaScript y Rust). Los detalles están en [Proyectos]({{ '/projects/' | relative_url }}).
 
 ### Instructor Técnico y Mentor Open-Source — Latinoamérica
 
@@ -45,12 +45,12 @@ También soy instructor técnico, mentor open-source y ponente invitado.
 - Mentoré a desarrolladores y estudiantes de cinco países (Perú, Colombia, Venezuela, Argentina y Bolivia) en Python, Rust y sistemas de bajo nivel, en clases pagadas y en comunidades open-source. En Perú, con estudiantes de UPC, Universidad del Pacífico y Cayetano Heredia.
 - Enseñé gestión de memoria, desarrollo bare-metal, concurrencia y paralelismo, y patrones type-safe en Rust.
 
-### Especialista en Logística de Importación — UNEX DIESEL SAC
+### Especialista Técnico y en Logística de Importación — UNEX DIESEL SAC
 
 *ago 2023 – jul 2024*
 
-- Coordiné operaciones de importación de extremo a extremo con proveedores internacionales y entidades regulatorias, y diseñé iniciativas de automatización que redujeron los tiempos de documentación.
-- Negocié con el proveedor en China el flete de $80 a $32.
+- Coordiné operaciones de importación de extremo a extremo con proveedores internacionales y entidades regulatorias, y diseñé iniciativas de automatización que redujeron los tiempos de documentación y la carga operativa.
+- Negocié con el proveedor en China el flete de $80 a $32 (−60 % neto, tras un recargo por feriado no previsto).
 
 ---
 
@@ -87,7 +87,6 @@ Universidad San Ignacio de Loyola (Lima, Perú) y San Ignacio University (Miami,
 - **Arduino Intermedio** (C/C++ para microcontroladores) — Instituto Wernher von Braun (2024)
 - **Microsoft Applied Skills:** Creación de un agente de IA (2026)
 - **Solana Developer Bootcamp** — Encode Club (2026)
-- **Claude Architect** — DevCompass
 
 ## Idiomas
 

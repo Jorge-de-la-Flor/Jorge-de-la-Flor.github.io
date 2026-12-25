@@ -1,6 +1,6 @@
 # jafa.dev — Jorge de la Flor
 
-Sitio personal de Jorge de la Flor (Embedded Rust & Firmware Engineer), hecho con Jekyll y publicado en GitHub Pages.
+Sitio personal de Jorge de la Flor (Software & Cyber-Physical Systems Engineer), hecho con Jekyll y publicado en GitHub Pages.
 
 No necesitas instalar nada: GitHub Pages compila el sitio solo en cada push a `main`.
 Si algo falla, el error aparece en la pestaña **Actions** del repositorio.
@@ -29,7 +29,7 @@ Así los buscadores cuentan jafa.dev como el original. En jafa.dev no pongas `ca
 
 | Ruta | Qué es |
 |---|---|
-| `_config.yml` | Configuración. El rol que se muestra en todo el sitio es `tagline`. |
+| `_config.yml` | Configuración. `tagline` es tu título (se ve en todo el sitio), `busco` el rol que buscas (aviso del inicio; vacío lo oculta) y `modalidad` cómo quieres trabajar (remoto, híbrido, reubicación; vacío la oculta). |
 | `_data/charlas.yml` | Lista de charlas (la usan el inicio, /talks/ y /cv/). |
 | `index.html` | Página de inicio. |
 | `pages/` | Páginas: about, projects, stack, services, contact, cv, blog (layout `page`). |

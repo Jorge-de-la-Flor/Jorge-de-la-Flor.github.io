@@ -2,12 +2,16 @@
 # Configuración del sitio jafa.dev (Jekyll en GitHub Pages)
 # ==========================================================
 title: Jorge de la Flor
-# Rol que se muestra en el inicio, en <title> y en las tarjetas de ponente.
-# Si cambias tu posicionamiento, cámbialo solo aquí.
-tagline: Embedded Rust & Firmware Engineer
+# Quién eres: se muestra en el inicio, en <title>, en el CV y en las tarjetas de ponente.
+tagline: Software & Cyber-Physical Systems Engineer
+# Rol que buscas: se muestra en el inicio como "Abierto a roles de ...".
+# Déjalo vacío ("") para ocultar ese aviso cuando ya no estés buscando.
+busco: Embedded Systems · Embedded Rust Engineer
+# Modalidad que aceptas: se muestra debajo del rol. Vacío ("") la oculta.
+modalidad: Remoto, o híbrido y presencial con reubicación
 description: >-
-  Firmware y software embebido en Rust y C para ESP32, STM32, Nordic nRF y RP2040.
-  También llevo sistemas Python y Rust a producción en la nube.
+  Software & Cyber-Physical Systems Engineer: firmware en Rust y C para ESP32, STM32,
+  Nordic nRF y RP2040, sistemas Python en producción sobre Azure y Rust en AWS Lambda.
 url: "https://jafa.dev"
 baseurl: ""
 locale: es_PE

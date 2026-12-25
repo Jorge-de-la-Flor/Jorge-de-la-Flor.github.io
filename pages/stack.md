@@ -41,7 +41,7 @@ Mi foco es el **firmware y los sistemas embebidos en Rust y C**, con Python para
 - **AWS:** Lambda con Rust (Cargo Lambda, arm64/Graviton, Function URLs), EC2, S3, IAM
 - **Rust:** axum, SeaORM
 - **Datos:** PostgreSQL, SQLite, SQLAlchemy
-- **Operación:** REST APIs, CI/CD con GitHub Actions, contenedores (Podman/Docker)
+- **Operación:** REST APIs, CI/CD, contenedores (Podman/Docker)
 
 ## Ingeniería de lenguajes
 

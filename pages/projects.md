@@ -26,7 +26,7 @@ Una sola API tipada en Python (**IOConfig**) describe un programa embebido una v
 
 Todo uso inválido de pines o periféricos se rechaza antes de generar, con diagnósticos estilo rustc en el idioma del usuario. El modo crítico solo se admite donde el chip tiene manual de seguridad del fabricante, el SDK declara MISRA y no hay memoria dinámica (hoy, STM32Cube).
 
-**Verificado, no supuesto:** 100 % de cobertura de sentencias y ramas, un banco que compila cada riel con el toolchain fijado de su SDK y 0 warnings, cada binario Rust revisado por memoria dinámica, cada `unsafe` con su comentario `SAFETY`, verificación de reglas MISRA C:2012 con Cppcheck y una auditoría completa archivo por archivo. Ya corre en hardware real.
+**Verificado, no supuesto:** 100 % de cobertura de sentencias y ramas, un banco que compila cada riel con el toolchain fijado de su SDK y 0 warnings (en Rust, un chip de 22 de las 24 familias STM32, sin avisos de clippy), cada binario Rust revisado por memoria dinámica, cada `unsafe` con su comentario `SAFETY` exigido por clippy, verificación de reglas MISRA C:2012 con Cppcheck y una auditoría completa archivo por archivo. Ya corre en hardware real.
 
 🔒 *Proyecto propietario: los detalles internos de arquitectura y generación no se publican.*
 
