@@ -3,38 +3,53 @@ title: CV
 description: "Currículum de Jorge de la Flor, Software & Cyber-Physical Systems Engineer: firmware y software embebido en Rust, C y Python."
 permalink: /cv/
 ---
-{%- comment -%}
-  Versión web del CV. A propósito NO incluye teléfono ni otros datos personales.
-  El botón "Guardar como PDF" usa la impresión del navegador (estilos @media print en main.scss).
-{%- endcomment -%}
+
+{%- comment -%} Versión web del CV. A propósito NO incluye teléfono ni otros
+datos personales. El botón "Guardar como PDF" usa la impresión del navegador
+(estilos @media print en main.scss). {%- endcomment -%}
 <article class="cv">
   <header class="cv-header">
     <h1>Jorge Aurelio de la Flor Argandoña</h1>
-    <p class="cv-role">{{ site.tagline }} — Rust · C · Python · Sistemas Embebidos y Distribuidos</p>
+    <p class="cv-role">
+      {{ site.tagline }} — Rust · C · Python · Sistemas Embebidos y Distribuidos
+    </p>
     <p class="cv-contact">
       Lima, Perú ·
       <a href="mailto:{{ site.contacto.email }}">{{ site.contacto.email }}</a> ·
-      <a href="https://www.linkedin.com/in/{{ site.contacto.linkedin }}">linkedin.com/in/{{ site.contacto.linkedin }}</a> ·
-      <a href="https://github.com/{{ site.contacto.github }}">github.com/{{ site.contacto.github }}</a> ·
+      <a href="https://www.linkedin.com/in/{{ site.contacto.linkedin }}"
+        >linkedin.com/in/{{ site.contacto.linkedin }}</a
+      >
+      ·
+      <a href="https://github.com/{{ site.contacto.github }}"
+        >github.com/{{ site.contacto.github }}</a
+      >
+      ·
       <a href="https://jafa.dev">jafa.dev</a>
     </p>
     <p class="cv-actions no-print">
-      <button type="button" class="cta-button" id="imprimir-cv">
-        <i class="fas fa-file-pdf" aria-hidden="true"></i> Guardar como PDF
-      </button>
+      <a
+        class="cta-button"
+        href="{{ '/assets/cv/cv_en.pdf' | relative_url }}"
+        download
+      >
+        <i class="fas fa-file-pdf" aria-hidden="true"></i> Descargar CV (PDF)
+      </a>
     </p>
   </header>
 
   <section>
     <h2>Perfil</h2>
     <p>
-      Desarrollador de software y sistemas ciberfísicos que trabaja con Rust y Python en firmware embebido,
-      servicios cloud y herramientas de lenguajes. Construí y mantengo la plataforma con la que opera una
-      empresa de administración de propiedades, en producción desde 2023. Creé un motor de firmware que genera
-      proyectos nativos en Rust y C para 33 targets de MCU, un runtime de automatización multi-tenant publicado
-      en PyPI sobre Azure y un transpilador bidireccional de 16 pares, cada uno verificado compilando y
-      ejecutando su salida con toolchains reales. Experiencia en producción sobre Azure; Rust en AWS Lambda.
-      Instructor técnico, mentor open-source y ponente invitado.
+      Desarrollador de software y sistemas ciberfísicos que trabaja con Rust y
+      Python en firmware embebido, servicios cloud y herramientas de lenguajes.
+      Construí y mantengo la plataforma con la que opera una empresa de
+      administración de propiedades, en producción desde 2023. Creé un motor de
+      firmware que genera proyectos nativos en Rust y C para 33 targets de MCU,
+      un runtime de automatización multi-tenant publicado en PyPI sobre Azure y
+      un transpilador bidireccional de 16 pares, cada uno verificado compilando
+      y ejecutando su salida con toolchains reales. Experiencia en producción
+      sobre Azure; Rust en AWS Lambda. Instructor técnico, mentor open-source y
+      ponente invitado.
     </p>
   </section>
 
@@ -42,36 +57,92 @@ permalink: /cv/
     <h2>Experiencia</h2>
 
     <div class="cv-item">
-      <h3>Lead Software Engineer — CR Solutions <span>Sep 2023 – Presente</span></h3>
+      <h3>
+        Lead Software Engineer — CR Solutions <span>Sep 2023 – Presente</span>
+      </h3>
       <ul>
-        <li>Levanté requerimientos con gerencia y agentes y los convertí en funcionalidades y prioridades; creé desde cero la plataforma con la que opera la empresa (10+ propiedades), dueño de la arquitectura y el código: backend Python, base de datos y web.</li>
-        <li>Cubre contratos y cobranzas, agentes y cálculo de comisiones, reportes para gerencia y avisos automáticos; reemplazó Excel y papel, redujo errores y morosidad, y dio a gerencia el estado de la empresa al instante.</li>
-        <li>Elegí stack y proveedores al menor costo operativo viable (p. ej., la web pasó de hosting pago a GitHub Pages + Cloudflare: solo el dominio); llevé los sistemas a producción estable y capacité al personal con documentación.</li>
-        <li>Asumí toda la tecnología de la empresa, del software al soporte diario, con mínimo privilegio: cuentas individuales, sin contraseñas compartidas, y accesos revocados al salir o cambiar de rol.</li>
+        <li>
+          Levanté requerimientos con gerencia y agentes y los convertí en
+          funcionalidades y prioridades; creé desde cero la plataforma con la
+          que opera la empresa (10+ propiedades), dueño de la arquitectura y el
+          código: backend Python, base de datos y web.
+        </li>
+        <li>
+          Cubre contratos y cobranzas, agentes y cálculo de comisiones, reportes
+          para gerencia y avisos automáticos; reemplazó Excel y papel, redujo
+          errores y morosidad, y dio a gerencia el estado de la empresa al
+          instante.
+        </li>
+        <li>
+          Elegí stack y proveedores al menor costo operativo viable (p. ej., la
+          web pasó de hosting pago a GitHub Pages + Cloudflare: solo el
+          dominio); llevé los sistemas a producción estable y capacité al
+          personal con documentación.
+        </li>
+        <li>
+          Asumí toda la tecnología de la empresa, del software al soporte
+          diario, con mínimo privilegio: cuentas individuales, sin contraseñas
+          compartidas, y accesos revocados al salir o cambiar de rol.
+        </li>
       </ul>
     </div>
 
     <div class="cv-item">
-      <h3>Systems &amp; Cloud Software Engineer — Independiente <span>Ago 2024 – Presente</span></h3>
+      <h3>
+        Systems &amp; Cloud Software Engineer — Independiente
+        <span>Ago 2024 – Presente</span>
+      </h3>
       <ul>
-        <li>Brindé servicios embebidos a pedido a laboratorios automotrices; p. ej., hice que una ECU de Hyundai se comunicara con un módulo Mitsubishi.</li>
-        <li>Creé productos propios, detallados en Proyectos: Apider, en producción sobre Azure y publicado en PyPI, validado por una suite end-to-end de 61 checks contra producción; Pyperantio, firmware para 33 targets de MCU en Rust y C, compilado en cada cambio con cada toolchain real; y OMNI-PY, transpilador 16/16 entre Java, Go, JavaScript y Rust.</li>
+        <li>
+          Brindé servicios embebidos a pedido a laboratorios automotrices; p.
+          ej., hice que una ECU de Hyundai se comunicara con un módulo
+          Mitsubishi.
+        </li>
+        <li>
+          Creé productos propios, detallados en Proyectos: Apider, en producción
+          sobre Azure y publicado en PyPI, validado por una suite end-to-end de
+          61 checks contra producción; Pyperantio, firmware para 33 targets de
+          MCU en Rust y C, compilado en cada cambio con cada toolchain real; y
+          OMNI-PY, transpilador 16/16 entre Java, Go, JavaScript y Rust.
+        </li>
       </ul>
     </div>
 
     <div class="cv-item">
-      <h3>Instructor Técnico y Mentor Open-Source — Latinoamérica <span>Ene 2024 – Presente</span></h3>
+      <h3>
+        Instructor Técnico y Mentor Open-Source — Latinoamérica
+        <span>Ene 2024 – Presente</span>
+      </h3>
       <ul>
-        <li>Mentoré a desarrolladores y estudiantes de cinco países (Perú: UPC, Universidad del Pacífico, Cayetano Heredia; Colombia, Venezuela, Argentina y Bolivia) en Python, Rust y sistemas de bajo nivel, en clases pagadas y en comunidades open-source.</li>
-        <li>Enseñé gestión de memoria, desarrollo bare-metal, concurrencia y paralelismo, y patrones type-safe en Rust, en alto y bajo nivel.</li>
+        <li>
+          Mentoré a desarrolladores y estudiantes de cinco países (Perú: UPC,
+          Universidad del Pacífico, Cayetano Heredia; Colombia, Venezuela,
+          Argentina y Bolivia) en Python, Rust y sistemas de bajo nivel, en
+          clases pagadas y en comunidades open-source.
+        </li>
+        <li>
+          Enseñé gestión de memoria, desarrollo bare-metal, concurrencia y
+          paralelismo, y patrones type-safe en Rust, en alto y bajo nivel.
+        </li>
       </ul>
     </div>
 
     <div class="cv-item">
-      <h3>Especialista Técnico y en Logística de Importación — UNEX DIESEL SAC <span>Ago 2023 – Jul 2024</span></h3>
+      <h3>
+        Especialista Técnico y en Logística de Importación — UNEX DIESEL SAC
+        <span>Ago 2023 – Jul 2024</span>
+      </h3>
       <ul>
-        <li>Coordiné operaciones de importación extremo a extremo con proveedores internacionales y entidades regulatorias; diseñé iniciativas de automatización que redujeron los tiempos de documentación y la carga operativa.</li>
-        <li>Negocié con el proveedor en China el flete de $80 a $32 (−60 % neto, tras un recargo por feriado no previsto).</li>
+        <li>
+          Coordiné operaciones de importación extremo a extremo con proveedores
+          internacionales y entidades regulatorias; diseñé iniciativas de
+          automatización que redujeron los tiempos de documentación y la carga
+          operativa.
+        </li>
+        <li>
+          Negocié con el proveedor en China el flete de $80 a $32 (−60 % neto,
+          tras un recargo por feriado no previsto).
+        </li>
       </ul>
     </div>
   </section>
@@ -80,53 +151,137 @@ permalink: /cv/
     <h2>Proyectos destacados</h2>
 
     <div class="cv-item">
-      <h3>Pyperantio <span>Python · Rust · embassy · esp-hal · rp2040-hal · C18 · MISRA C</span></h3>
+      <h3>
+        Pyperantio
+        <span
+          >Python · Rust · embassy · esp-hal · rp2040-hal · C18 · MISRA C</span
+        >
+      </h3>
       <ul>
-        <li>Una sola API tipada en Python (IOConfig) describe un programa embebido una vez y genera un proyecto nativo completo por target: Rust sobre embassy (STM32, Nordic nRF), esp-hal (ESP32, incluidos los RISC-V C3/C6) y rp2040-hal, async o sin executor, o C para STM32Cube, Arduino, ESP-IDF y pico-sdk. Cubre GPIO, interrupciones, ADC/DAC, PWM, UART/SPI/I2C (con DMA en STM32), tiempos, drivers y C heredado; 33 targets.</li>
-        <li>Todo uso inválido de pines o periféricos se rechaza antes de generar, con diagnósticos estilo rustc en el idioma del usuario. El modo crítico solo se admite donde el chip tiene manual de seguridad del fabricante, el SDK declara MISRA y no hay memoria dinámica (hoy STM32Cube).</li>
-        <li>Verificado, no supuesto: 100 % de cobertura de sentencias y ramas, un banco que compila cada riel con el toolchain fijado de su SDK y 0 warnings (en Rust, un chip de 22 de las 24 familias STM32, sin avisos de clippy), cada binario Rust revisado por memoria dinámica, cada unsafe con su comentario SAFETY exigido por clippy, verificación de reglas MISRA C:2012 con Cppcheck y una auditoría completa archivo por archivo. Ya corre en hardware real.</li>
+        <li>
+          Una sola API tipada en Python (IOConfig) describe un programa embebido
+          una vez y genera un proyecto nativo completo por target: Rust sobre
+          embassy (STM32, Nordic nRF), esp-hal (ESP32, incluidos los RISC-V
+          C3/C6) y rp2040-hal, async o sin executor, o C para STM32Cube,
+          Arduino, ESP-IDF y pico-sdk. Cubre GPIO, interrupciones, ADC/DAC, PWM,
+          UART/SPI/I2C (con DMA en STM32), tiempos, drivers y C heredado; 33
+          targets.
+        </li>
+        <li>
+          Todo uso inválido de pines o periféricos se rechaza antes de generar,
+          con diagnósticos estilo rustc en el idioma del usuario. El modo
+          crítico solo se admite donde el chip tiene manual de seguridad del
+          fabricante, el SDK declara MISRA y no hay memoria dinámica (hoy
+          STM32Cube).
+        </li>
+        <li>
+          Verificado, no supuesto: 100 % de cobertura de sentencias y ramas, un
+          banco que compila cada riel con el toolchain fijado de su SDK y 0
+          warnings (en Rust, un chip de 22 de las 24 familias STM32, sin avisos
+          de clippy), cada binario Rust revisado por memoria dinámica, cada
+          unsafe con su comentario SAFETY exigido por clippy, verificación de
+          reglas MISRA C:2012 con Cppcheck y una auditoría completa archivo por
+          archivo. Ya corre en hardware real.
+        </li>
       </ul>
     </div>
 
     <div class="cv-item">
-      <h3>Apider SDK <span>Python · Azure Functions · pypi.org/project/apider · MCP · Paddle</span></h3>
+      <h3>
+        Apider SDK
+        <span
+          >Python · Azure Functions · pypi.org/project/apider · MCP ·
+          Paddle</span
+        >
+      </h3>
       <ul>
-        <li>Runtime serverless multi-tenant en producción sobre Azure: un SDK Python para Email, Telegram, WhatsApp, Discord, Slack, Google Sheets, HTTP, webhooks y tareas programadas, más un módulo de IA (tool-use agéntico, extracción estructurada, RAG) sobre su catálogo de herramientas MCP. La lógica de integración y los secretos quedan del lado servidor; facturación con Paddle.</li>
+        <li>
+          Runtime serverless multi-tenant en producción sobre Azure: un SDK
+          Python para Email, Telegram, WhatsApp, Discord, Slack, Google Sheets,
+          HTTP, webhooks y tareas programadas, más un módulo de IA (tool-use
+          agéntico, extracción estructurada, RAG) sobre su catálogo de
+          herramientas MCP. La lógica de integración y los secretos quedan del
+          lado servidor; facturación con Paddle.
+        </li>
       </ul>
     </div>
 
     <div class="cv-item">
-      <h3>OMNI-PY <span>Python (ast) · núcleo Rust/PyO3 · Java · Go · JavaScript · Rust</span></h3>
+      <h3>
+        OMNI-PY
+        <span
+          >Python (ast) · núcleo Rust/PyO3 · Java · Go · JavaScript · Rust</span
+        >
+      </h3>
       <ul>
-        <li>Transpilador bidireccional entre Java, Go, JavaScript y Rust (los 16 pares) con un AST de Python como pivote. Un análisis de seguridad estático con núcleo Rust/PyO3 bloquea mutaciones de tipo, nulabilidad y división por cero antes de emitir, y la salida en Rust respeta el ownership. 372 tests compilan, ejecutan y comparan la salida con Python en javac, go, rustc y node. v0.4.</li>
+        <li>
+          Transpilador bidireccional entre Java, Go, JavaScript y Rust (los 16
+          pares) con un AST de Python como pivote. Un análisis de seguridad
+          estático con núcleo Rust/PyO3 bloquea mutaciones de tipo, nulabilidad
+          y división por cero antes de emitir, y la salida en Rust respeta el
+          ownership. 372 tests compilan, ejecutan y comparan la salida con
+          Python en javac, go, rustc y node. v0.4.
+        </li>
       </ul>
     </div>
 
     <div class="cv-item">
-      <h3>Refrendo <span>Rust · Windows/Linux · TLS 1.3 · IEC 62443-4-2 (SL 2)</span></h3>
+      <h3>
+        Refrendo
+        <span>Rust · Windows/Linux · TLS 1.3 · IEC 62443-4-2 (SL 2)</span>
+      </h3>
       <ul>
-        <li>Remediación gobernada para servidores de planta en entornos OT (historiadores, SCADA, gateways): detecta fallas reales y convierte cada corrección en un permiso de un catálogo cerrado de acciones, firmado según su riesgo, con auditoría a prueba de manipulación y operación sin internet. v0.1 en preproducción, sin certificar: diseño y evidencia mapeados a IEC 62443-4-2 nivel SL 2, con modelo de amenazas y guía de endurecimiento.</li>
+        <li>
+          Remediación gobernada para servidores de planta en entornos OT
+          (historiadores, SCADA, gateways): detecta fallas reales y convierte
+          cada corrección en un permiso de un catálogo cerrado de acciones,
+          firmado según su riesgo, con auditoría a prueba de manipulación y
+          operación sin internet. v0.1 en preproducción, sin certificar: diseño
+          y evidencia mapeados a IEC 62443-4-2 nivel SL 2, con modelo de
+          amenazas y guía de endurecimiento.
+        </li>
       </ul>
     </div>
 
     <div class="cv-item">
       <h3>FrostCloud <span>Rust · axum · SeaORM · PostgreSQL/SQLite</span></h3>
       <ul>
-        <li>Plano de control íntegramente en Rust para cuentas, identidad, catálogo de servicios y activaciones, fuera del camino de datos; fronteras arquitectónicas impuestas por crate y tokens guardados solo como hash.</li>
+        <li>
+          Plano de control íntegramente en Rust para cuentas, identidad,
+          catálogo de servicios y activaciones, fuera del camino de datos;
+          fronteras arquitectónicas impuestas por crate y tokens guardados solo
+          como hash.
+        </li>
       </ul>
     </div>
 
     <div class="cv-item">
-      <h3>Pycaudal <span>Python · solo stdlib · CLI · Generador de ADR</span></h3>
+      <h3>
+        Pycaudal <span>Python · solo stdlib · CLI · Generador de ADR</span>
+      </h3>
       <ul>
-        <li>Modela pipelines como etapas con capacidad y latencia para hallar el cuello de botella, el throughput sostenible y la estabilidad; prescribe el cambio mínimo para alcanzar una tasa objetivo y emite un Architecture Decision Report compartible. Cero dependencias; las asunciones del modelo siempre se explicitan.</li>
+        <li>
+          Modela pipelines como etapas con capacidad y latencia para hallar el
+          cuello de botella, el throughput sostenible y la estabilidad;
+          prescribe el cambio mínimo para alcanzar una tasa objetivo y emite un
+          Architecture Decision Report compartible. Cero dependencias; las
+          asunciones del modelo siempre se explicitan.
+        </li>
       </ul>
     </div>
 
     <div class="cv-item">
-      <h3>Plataforma de Sensado Distribuido <span>ESP32 · Raspberry Pi · Filtro de Kalman · MQTT · SQLite</span></h3>
+      <h3>
+        Plataforma de Sensado Distribuido
+        <span>ESP32 · Raspberry Pi · Filtro de Kalman · MQTT · SQLite</span>
+      </h3>
       <ul>
-        <li>Sistema ciberfísico sobre tres nodos: filtrado de Kalman en tiempo discreto sobre el MCU, pipeline multi-sensor controlado por FSM (PIR + ultrasónico), distribución UART → MQTT → edge, persistencia SQLite, REST API y dashboard en vivo con SSE.</li>
+        <li>
+          Sistema ciberfísico sobre tres nodos: filtrado de Kalman en tiempo
+          discreto sobre el MCU, pipeline multi-sensor controlado por FSM (PIR +
+          ultrasónico), distribución UART → MQTT → edge, persistencia SQLite,
+          REST API y dashboard en vivo con SSE.
+        </li>
       </ul>
     </div>
   </section>
@@ -134,14 +289,49 @@ permalink: /cv/
   <section>
     <h2>Competencias técnicas</h2>
     <dl class="cv-skills">
-      <dt>Lenguajes</dt><dd>Python · Rust (sistemas, embebido y servicios web) · C/C++ (embebido) · SQL · Bash</dd>
-      <dt>Sistemas Embebidos</dt><dd>ESP32 (incl. RISC-V C3/C6), STM32, Nordic nRF, Arduino, RP2040 · UART, I2C, SPI, MQTT · Rust: embassy, esp-hal, rp2040-hal, embedded-hal, bare-metal · generación de firmware multi-target · verificación de reglas MISRA C:2012 (Cppcheck), C18, PlatformIO</dd>
-      <dt>Cloud y Backend</dt><dd>Azure Functions, diseño serverless multi-tenant, REST APIs, CI/CD, contenedores (Podman/Docker), Azure Table Storage · AWS Lambda con Rust (Cargo Lambda, arm64/Graviton, Function URLs), EC2, S3, IAM · axum, SeaORM, PostgreSQL, SQLite, SQLAlchemy</dd>
-      <dt>Language Engineering</dt><dd>Python ast, transformación de AST, diseño de transpiladores bidireccionales (16 pares de lenguajes), lexing/parsing, inferencia de tipos, análisis estático de doble motor, PyO3 (FFI Rust↔Python)</dd>
-      <dt>Sistemas de Agentes IA</dt><dd>Diseño de servidores MCP (Model Context Protocol), tool-use agéntico, JSON-RPC 2.0</dd>
-      <dt>Seguridad</dt><dd>Aislamiento multi-tenant, derivación de claves y cifrado de payload, sandboxing, endurecimiento anti-SSRF, hashing de tokens, auditoría encadenada SHA-256, IEC 62443-4-2</dd>
-      <dt>Modelado de Sistemas</dt><dd>Teoría de colas (M/M/1), simulación en tiempo discreto, modelado por DAG, ley de Little</dd>
-      <dt>Idiomas</dt><dd>Español (nativo) · Inglés (avanzado) · Chino (básico, HSK 2)</dd>
+      <dt>Lenguajes</dt>
+      <dd>
+        Python · Rust (sistemas, embebido y servicios web) · C/C++ (embebido) ·
+        SQL · Bash
+      </dd>
+      <dt>Sistemas Embebidos</dt>
+      <dd>
+        ESP32 (incl. RISC-V C3/C6), STM32, Nordic nRF, Arduino, RP2040 · UART,
+        I2C, SPI, MQTT · Rust: embassy, esp-hal, rp2040-hal, embedded-hal,
+        bare-metal · generación de firmware multi-target · verificación de
+        reglas MISRA C:2012 (Cppcheck), C18, PlatformIO
+      </dd>
+      <dt>Cloud y Backend</dt>
+      <dd>
+        Azure Functions, diseño serverless multi-tenant, REST APIs, CI/CD,
+        contenedores (Podman/Docker), Azure Table Storage · AWS Lambda con Rust
+        (Cargo Lambda, arm64/Graviton, Function URLs), EC2, S3, IAM · axum,
+        SeaORM, PostgreSQL, SQLite, SQLAlchemy
+      </dd>
+      <dt>Language Engineering</dt>
+      <dd>
+        Python ast, transformación de AST, diseño de transpiladores
+        bidireccionales (16 pares de lenguajes), lexing/parsing, inferencia de
+        tipos, análisis estático de doble motor, PyO3 (FFI Rust↔Python)
+      </dd>
+      <dt>Sistemas de Agentes IA</dt>
+      <dd>
+        Diseño de servidores MCP (Model Context Protocol), tool-use agéntico,
+        JSON-RPC 2.0
+      </dd>
+      <dt>Seguridad</dt>
+      <dd>
+        Aislamiento multi-tenant, derivación de claves y cifrado de payload,
+        sandboxing, endurecimiento anti-SSRF, hashing de tokens, auditoría
+        encadenada SHA-256, IEC 62443-4-2
+      </dd>
+      <dt>Modelado de Sistemas</dt>
+      <dd>
+        Teoría de colas (M/M/1), simulación en tiempo discreto, modelado por
+        DAG, ley de Little
+      </dd>
+      <dt>Idiomas</dt>
+      <dd>Español (nativo) · Inglés (avanzado) · Chino (básico, HSK 2)</dd>
     </dl>
   </section>
 
@@ -149,23 +339,37 @@ permalink: /cv/
     <h2>Conferencias y escritura</h2>
     <ul>
       {%- for charla in site.data.charlas %}
-      <li>“{{ charla.titulo }}” — {{ charla.evento }} · {{ charla.lugar }} · {{ charla.fecha_corta }}</li>
+      <li>
+        “{{ charla.titulo }}” — {{ charla.evento }} · {{ charla.lugar }} · {{
+        charla.fecha_corta }}
+      </li>
       {%- endfor %}
-      <li>Autor de <em>The Agnostic Engineer: Architecture Beyond Infrastructure</em> (manuscrito completo, sin publicar), sobre diseñar sistemas que sobreviven a cambios de infraestructura, lenguaje y proveedor.</li>
+      <li>
+        Autor de
+        <em>The Agnostic Engineer: Architecture Beyond Infrastructure</em>
+        (manuscrito completo, sin publicar), sobre diseñar sistemas que
+        sobreviven a cambios de infraestructura, lenguaje y proveedor.
+      </li>
     </ul>
   </section>
 
   <section>
     <h2>Educación y certificaciones</h2>
     <ul>
-      <li>Licenciatura en Negocios Internacionales, doble titulación — Universidad San Ignacio de Loyola (Lima, Perú) y San Ignacio University (Miami, EE. UU.), 2019–2024. Tercio superior; 1.er lugar, Ferias Internacionales USIL–SIU (2020).</li>
-      <li>Arduino Intermedio (C/C++ para microcontroladores) – Instituto Wernher von Braun (2024)</li>
-      <li>Microsoft Applied Skills: Creación de un agente de IA (2026) · Solana Developer Bootcamp – Encode Club (2026)</li>
+      <li>
+        Licenciatura en Negocios Internacionales, doble titulación — Universidad
+        San Ignacio de Loyola (Lima, Perú) y San Ignacio University (Miami, EE.
+        UU.), 2019–2024. Tercio superior; 1.er lugar, Ferias Internacionales
+        USIL–SIU (2020).
+      </li>
+      <li>
+        Arduino Intermedio (C/C++ para microcontroladores) – Instituto Wernher
+        von Braun (2024)
+      </li>
+      <li>
+        Microsoft Applied Skills: Creación de un agente de IA (2026) · Solana
+        Developer Bootcamp – Encode Club (2026)
+      </li>
     </ul>
   </section>
 </article>
-
-<script>
-  // Abre el diálogo de impresión para guardar el CV como PDF
-  document.getElementById('imprimir-cv').addEventListener('click', function () { window.print(); });
-</script>
